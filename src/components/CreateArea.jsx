@@ -4,11 +4,10 @@ import Fab from "@mui/material/Fab";
 import Zoom from "@mui/material/Zoom";
 
 function CreateArea(props) {
-  let [inputText, setInputText] = useState({ title: "", content: "" });
-  let [showStat, setShowStat] = useState(false);
+  const [inputText, setInputText] = useState({ title: "", content: "" });
+  const [showStat, setShowStat] = useState(false);
 
   function changeStatState() {
-    console.log("clicked");
     setShowStat(true);
   }
 
@@ -20,8 +19,24 @@ function CreateArea(props) {
     setInputText({ ...inputText, content: event.target.value });
   }
 
+  function handleSubmit(event) {
+    event.preventDefault();
+
+    const trimmedTitle = inputText.title.trim();
+    const trimmedContent = inputText.content.trim();
+
+    if (!trimmedTitle || !trimmedContent) {
+      alert("Both Title and Content are required.");
+      return;
+    }
+
+    props.onClick(inputText);
+    setInputText({ title: "", content: "" });
+    setShowStat(false);
+  }
+
   return (
-    <form className="create-note">
+    <form className="create-note" onSubmit={handleSubmit}>
       <input
         name="title"
         placeholder="Title"
@@ -38,15 +53,7 @@ function CreateArea(props) {
         onClick={changeStatState}
       />
       <Zoom in={showStat}>
-        <Fab
-          type="button"
-          onClick={() => {
-            props.onClick(inputText);
-            setInputText({ title: "", content: "" });
-            setShowStat(false);
-          }}
-          display={showStat ? "null" : "none"}
-        >
+        <Fab type="submit">
           <AddIcon />
         </Fab>
       </Zoom>

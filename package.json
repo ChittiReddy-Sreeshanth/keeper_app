@@ -5,6 +5,7 @@
   "keywords": [],
   "main": "src/index.tsx",
   "dependencies": {
+<<<<<<< HEAD
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "@mui/icons-material": "5.15.2",
@@ -12,10 +13,20 @@
     "@emotion/styled": "11.11.0",
     "@mui/styled-engine": "5.15.2",
     "@emotion/react": "11.11.3"
+=======
+    "@emotion/react": "11.11.3",
+    "@emotion/styled": "11.11.0",
+    "@mui/icons-material": "5.15.2",
+    "@mui/material": "5.15.2",
+    "@mui/styled-engine": "5.15.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+>>>>>>> 58261d516c5baebca1832ac212f5b0c9834139ea
   },
   "devDependencies": {
     "@types/react": "18.2.38",
     "@types/react-dom": "18.0.9",
+<<<<<<< HEAD
     "typescript": "4.4.2",
     "vite": "^5.0.11",
     "@vitejs/plugin-react": "^4.2.1"
@@ -23,6 +34,15 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+=======
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.8.3",
+    "vite": "^5.0.11"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+>>>>>>> 58261d516c5baebca1832ac212f5b0c9834139ea
     "preview": "vite preview"
   },
   "browserslist": [
@@ -31,4 +51,8 @@
     "not ie <= 11",
     "not op_mini all"
   ]
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 58261d516c5baebca1832ac212f5b0c9834139ea
