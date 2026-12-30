@@ -30,19 +30,6 @@ The Keeper App helps users manage their notes with an intuitive UI and seamless 
 
 ---
 
-## 🌐 Deployment
-
-🔗 [Live Demo Link](https://your-deployment-link.com)  
-*(Replace with your actual Netlify/Vercel deployment link)*
-
----
-
-## 📂 Repository Link
-
-🔗 [GitHub Repository](https://github.com/sreeshanth1806/My_Keeper_app_Tutedude/tree/main)
-
----
-
 ## 📝 What problems we faced
 
 - Integrating TailwindCSS with React was challenging initially.
